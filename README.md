@@ -14,7 +14,9 @@ Java
 ##What i learnt
 
 -User input in Java
+
 -Writing mathematical expressions in Java
 
 ##Author
+
 Shruti Gholap
